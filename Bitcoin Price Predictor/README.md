@@ -65,16 +65,6 @@ or on Windows
 cd "Bitcoin-Price-Predictor"
 ```
 
-### 3. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Run the Notebook
-
----
-
 ## Machine Learning Pipeline
 
 ### Data Preprocessing
